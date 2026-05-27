@@ -52,8 +52,8 @@ graph TD
     WebAPI -->|HTTP REST| FastAPI
     WebWS -->|WS Event Streams| FastAPI
     
-    MobAPI -->|HTTP REST (10.0.2.2)| FastAPI
-    MobWS -->|WebSocket (10.0.2.2)| FastAPI
+    MobAPI -->|HTTP REST via 10.0.2.2| FastAPI
+    MobWS -->|WebSocket via 10.0.2.2| FastAPI
     
     FastAPI --> SQLDB
     FastAPI --> VectorDB
